@@ -1,0 +1,201 @@
+product_id,category,price,cost,avg_rating
+PROD_0001,Electronics,211.47,135.91,4.9
+PROD_0002,Electronics,105.48,44.37,2.6
+PROD_0003,Electronics,808.27,377.48,3.9
+PROD_0004,Electronics,930.71,599.3,4.5
+PROD_0005,Electronics,470.27,234.1,3.4
+PROD_0006,Electronics,865.77,439.09,4.3
+PROD_0007,Electronics,733.73,240.63,3.2
+PROD_0008,Electronics,811.07,387.86,4.7
+PROD_0009,Electronics,296.37,187.74,4.9
+PROD_0010,Electronics,623.23,336.95,2.8
+PROD_0011,Electronics,67.16,27.01,3.7
+PROD_0012,Electronics,961.81,360.42,4.5
+PROD_0013,Electronics,997.49,542.79,3.4
+PROD_0014,Electronics,909.79,446.63,4.9
+PROD_0015,Electronics,690.5,230.06,4.5
+PROD_0016,Electronics,202.92,113.27,4.0
+PROD_0017,Electronics,54.63,34.1,4.0
+PROD_0018,Electronics,58.93,27.63,3.2
+PROD_0019,Electronics,293.62,136.73,3.8
+PROD_0020,Electronics,573.28,218.77,3.7
+PROD_0021,Electronics,657.23,400.56,4.4
+PROD_0022,Electronics,672.62,209.75,3.4
+PROD_0023,Electronics,393.89,188.17,3.1
+PROD_0024,Electronics,983.24,530.55,4.6
+PROD_0025,Electronics,391.62,130.78,3.8
+PROD_0026,Electronics,509.84,289.95,2.7
+PROD_0027,Electronics,734.38,272.05,3.6
+PROD_0028,Electronics,416.58,236.38,3.8
+PROD_0029,Electronics,417.51,247.36,3.9
+PROD_0030,Electronics,170.64,73.87,4.0
+PROD_0031,Electronics,39.19,20.02,4.2
+PROD_0032,Electronics,792.49,459.62,4.7
+PROD_0033,Electronics,855.47,336.48,4.1
+PROD_0034,Electronics,311.02,200.78,4.5
+PROD_0035,Electronics,951.67,476.84,3.4
+PROD_0036,Electronics,433.55,157.98,4.4
+PROD_0037,Electronics,534.49,253.13,4.3
+PROD_0038,Electronics,144.25,46.39,2.9
+PROD_0039,Electronics,403.35,178.86,2.9
+PROD_0040,Electronics,358.6,128.09,3.1
+PROD_0041,Electronics,421.34,259.8,4.4
+PROD_0042,Electronics,167.52,71.01,2.9
+PROD_0043,Electronics,341.53,214.47,5.0
+PROD_0044,Electronics,614.38,214.64,3.3
+PROD_0045,Electronics,941.34,396.36,3.8
+PROD_0046,Electronics,355.55,118.21,3.7
+PROD_0047,Electronics,631.37,266.04,4.8
+PROD_0048,Electronics,196.45,66.62,4.6
+PROD_0049,Electronics,177.99,68.77,4.2
+PROD_0050,Electronics,438.2,213.94,3.0
+PROD_0051,Clothing,23.75,14.28,3.4
+PROD_0052,Clothing,28.29,9.84,2.9
+PROD_0053,Clothing,138.16,74.94,4.3
+PROD_0054,Clothing,191.21,91.31,5.0
+PROD_0055,Clothing,98.13,37.94,3.9
+PROD_0056,Clothing,73.24,35.4,3.1
+PROD_0057,Clothing,53.12,31.52,3.2
+PROD_0058,Clothing,130.58,71.39,4.4
+PROD_0059,Clothing,152.1,56.66,3.6
+PROD_0060,Clothing,55.02,26.95,4.7
+PROD_0061,Clothing,174.71,111.55,3.6
+PROD_0062,Clothing,77.61,26.37,3.1
+PROD_0063,Clothing,178.2,91.84,3.4
+PROD_0064,Clothing,90.88,37.37,4.8
+PROD_0065,Clothing,96.1,49.36,4.8
+PROD_0066,Clothing,181.52,84.3,3.8
+PROD_0067,Clothing,59.34,37.43,4.4
+PROD_0068,Clothing,152.89,49.93,4.9
+PROD_0069,Clothing,27.5,9.72,3.6
+PROD_0070,Clothing,44.11,26.43,2.9
+PROD_0071,Clothing,121.94,52.3,3.9
+PROD_0072,Clothing,36.55,20.47,3.2
+PROD_0073,Clothing,163.5,80.18,4.1
+PROD_0074,Clothing,71.94,27.19,3.4
+PROD_0075,Clothing,102.04,63.56,4.2
+PROD_0076,Clothing,24.92,8.2,3.6
+PROD_0077,Clothing,144.22,52.89,3.2
+PROD_0078,Clothing,76.46,30.44,3.5
+PROD_0079,Clothing,151.21,82.52,4.7
+PROD_0080,Clothing,178.34,71.99,4.7
+PROD_0081,Clothing,70.51,39.45,4.0
+PROD_0082,Clothing,113.92,46.14,3.7
+PROD_0083,Clothing,158.57,64.9,3.2
+PROD_0084,Clothing,63.68,30.59,4.1
+PROD_0085,Clothing,172.51,62.92,4.6
+PROD_0086,Clothing,22.83,8.55,3.8
+PROD_0087,Clothing,143.24,84.38,4.3
+PROD_0088,Clothing,39.0,17.12,4.3
+PROD_0089,Clothing,197.17,127.39,5.0
+PROD_0090,Clothing,190.98,87.37,4.4
+PROD_0091,Clothing,40.31,21.53,3.5
+PROD_0092,Clothing,32.84,11.79,4.9
+PROD_0093,Clothing,196.78,93.0,4.8
+PROD_0094,Clothing,116.45,39.08,3.8
+PROD_0095,Home & Kitchen,311.62,202.27,3.4
+PROD_0096,Home & Kitchen,192.62,118.38,2.7
+PROD_0097,Home & Kitchen,257.19,117.41,4.0
+PROD_0098,Home & Kitchen,439.24,208.41,5.0
+PROD_0099,Home & Kitchen,118.68,69.05,4.1
+PROD_0100,Home & Kitchen,132.7,47.6,3.7
+PROD_0101,Home & Kitchen,251.72,79.97,3.8
+PROD_0102,Home & Kitchen,115.39,34.99,3.4
+PROD_0103,Home & Kitchen,155.06,72.43,3.0
+PROD_0104,Home & Kitchen,294.03,161.31,3.6
+PROD_0105,Home & Kitchen,341.0,149.3,3.8
+PROD_0106,Home & Kitchen,446.3,207.11,2.9
+PROD_0107,Home & Kitchen,105.87,35.21,2.9
+PROD_0108,Home & Kitchen,448.65,162.48,3.0
+PROD_0109,Home & Kitchen,272.16,149.61,3.4
+PROD_0110,Home & Kitchen,121.59,74.85,3.7
+PROD_0111,Home & Kitchen,266.32,155.9,4.3
+PROD_0112,Home & Kitchen,455.47,213.62,3.9
+PROD_0113,Home & Kitchen,165.94,84.73,3.8
+PROD_0114,Home & Kitchen,412.91,150.37,5.0
+PROD_0115,Home & Kitchen,173.85,93.92,3.5
+PROD_0116,Home & Kitchen,482.22,250.3,2.5
+PROD_0117,Home & Kitchen,475.03,262.62,4.3
+PROD_0118,Home & Kitchen,79.67,38.39,5.0
+PROD_0119,Home & Kitchen,133.8,86.91,3.1
+PROD_0120,Home & Kitchen,315.69,151.16,3.2
+PROD_0121,Home & Kitchen,20.45,7.06,3.7
+PROD_0122,Home & Kitchen,81.54,37.74,4.9
+PROD_0123,Home & Kitchen,134.03,50.7,3.7
+PROD_0124,Home & Kitchen,32.74,20.94,4.1
+PROD_0125,Home & Kitchen,399.46,155.41,4.6
+PROD_0126,Home & Kitchen,185.12,92.3,3.6
+PROD_0127,Home & Kitchen,272.07,119.83,3.5
+PROD_0128,Home & Kitchen,20.39,11.93,5.0
+PROD_0129,Home & Kitchen,65.44,30.26,5.0
+PROD_0130,Home & Kitchen,211.28,117.78,4.3
+PROD_0131,Books,11.77,6.22,2.4
+PROD_0132,Books,13.18,5.55,4.4
+PROD_0133,Books,29.75,10.97,3.9
+PROD_0134,Books,40.72,15.71,3.4
+PROD_0135,Books,29.04,12.84,4.2
+PROD_0136,Books,49.71,21.27,2.8
+PROD_0137,Books,30.29,12.56,2.9
+PROD_0138,Books,29.34,15.5,5.0
+PROD_0139,Books,8.31,3.35,2.4
+PROD_0140,Books,8.14,2.69,3.6
+PROD_0141,Books,41.27,25.55,3.4
+PROD_0142,Books,34.69,21.99,3.3
+PROD_0143,Books,19.17,11.49,4.3
+PROD_0144,Books,11.99,7.68,3.8
+PROD_0145,Books,25.39,16.09,5.0
+PROD_0146,Books,41.4,22.89,1.8
+PROD_0147,Books,33.25,14.83,3.8
+PROD_0148,Books,44.09,23.31,3.7
+PROD_0149,Books,41.23,25.29,4.5
+PROD_0150,Books,48.44,29.17,4.6
+PROD_0151,Books,41.87,13.83,4.1
+PROD_0152,Books,37.21,15.11,2.6
+PROD_0153,Books,10.1,4.13,4.2
+PROD_0154,Books,46.16,19.97,4.1
+PROD_0155,Sports & Outdoors,138.54,61.28,5.0
+PROD_0156,Sports & Outdoors,133.74,41.07,2.9
+PROD_0157,Sports & Outdoors,160.94,60.91,3.8
+PROD_0158,Sports & Outdoors,82.4,37.78,3.4
+PROD_0159,Sports & Outdoors,106.59,54.5,3.8
+PROD_0160,Sports & Outdoors,230.99,143.62,4.0
+PROD_0161,Sports & Outdoors,139.03,49.81,3.2
+PROD_0162,Sports & Outdoors,230.36,69.48,2.5
+PROD_0163,Sports & Outdoors,300.58,98.18,4.1
+PROD_0164,Sports & Outdoors,81.51,50.05,3.2
+PROD_0165,Sports & Outdoors,119.69,49.6,3.5
+PROD_0166,Sports & Outdoors,249.13,131.2,2.7
+PROD_0167,Sports & Outdoors,238.58,145.06,3.8
+PROD_0168,Sports & Outdoors,257.48,134.57,3.0
+PROD_0169,Sports & Outdoors,164.07,50.2,3.2
+PROD_0170,Sports & Outdoors,156.58,56.76,3.5
+PROD_0171,Sports & Outdoors,275.57,166.73,4.0
+PROD_0172,Sports & Outdoors,334.32,162.96,1.8
+PROD_0173,Sports & Outdoors,348.33,121.83,3.8
+PROD_0174,Sports & Outdoors,20.64,13.22,4.7
+PROD_0175,Beauty & Personal Care,87.12,37.82,3.0
+PROD_0176,Beauty & Personal Care,28.22,16.16,4.3
+PROD_0177,Beauty & Personal Care,38.93,11.78,2.7
+PROD_0178,Beauty & Personal Care,64.02,23.56,3.4
+PROD_0179,Beauty & Personal Care,77.05,30.32,2.5
+PROD_0180,Beauty & Personal Care,60.79,20.39,3.1
+PROD_0181,Beauty & Personal Care,47.19,19.68,3.5
+PROD_0182,Beauty & Personal Care,15.25,5.65,4.1
+PROD_0183,Beauty & Personal Care,16.41,7.92,2.0
+PROD_0184,Beauty & Personal Care,35.84,14.91,3.2
+PROD_0185,Beauty & Personal Care,81.38,24.95,3.2
+PROD_0186,Beauty & Personal Care,39.42,17.62,4.5
+PROD_0187,Beauty & Personal Care,32.98,10.97,3.5
+PROD_0188,Beauty & Personal Care,75.38,26.17,3.3
+PROD_0189,Beauty & Personal Care,68.89,27.63,3.7
+PROD_0190,Beauty & Personal Care,22.07,14.24,4.6
+PROD_0191,Toys & Games,34.72,17.31,2.2
+PROD_0192,Toys & Games,143.2,85.25,4.7
+PROD_0193,Toys & Games,126.16,80.86,3.1
+PROD_0194,Toys & Games,117.15,50.76,3.7
+PROD_0195,Toys & Games,36.64,17.19,3.6
+PROD_0196,Toys & Games,29.14,17.39,4.7
+PROD_0197,Toys & Games,145.74,58.58,3.1
+PROD_0198,Toys & Games,123.97,37.64,2.6
+PROD_0199,Toys & Games,41.34,22.62,2.4
+PROD_0200,Toys & Games,132.11,82.05,3.0
